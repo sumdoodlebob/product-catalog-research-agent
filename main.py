@@ -44,6 +44,9 @@ def live_model():
 
 async def main():
     graph = build_agent(live_model())
+    print("\nATLAS | Agent for Tool-driven Lookup and Assisted Shortlisting")
+    print("Search intelligently. Shortlist confidently.\n")
+    print("ATLAS> Hi, I'm ATLAS. What product are you looking for? Type /quit to exit.")
     while True:
         try:
             text = input("You> ").strip()
@@ -56,7 +59,7 @@ async def main():
                 state = await turn(graph, text)
             except ProviderError as exc:
                 raise SystemExit(str(exc)) from None
-            print("Agent>", state["messages"][-1].content)
+            print("ATLAS>", state["messages"][-1].content)
 
 
 if __name__ == "__main__":

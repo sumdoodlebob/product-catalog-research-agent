@@ -1,4 +1,8 @@
-# Product catalog research agent
+# ATLAS — Product Catalog Research Agent
+
+**Agent for Tool-driven Lookup and Assisted Shortlisting**
+
+*Search intelligently. Shortlist confidently.*
 
 Search 63 products, resolve ambiguous matches and maintain a priced shortlist in one terminal session. Built on the [aseriousco product-catalog-kit](https://github.com/aseriousco/product-catalog-kit/tree/a9a321d4316b9fcbef8e023238067de81345c207). The [original starter README](README-starter.md), catalog service, product data and fixed evaluation queries are preserved.
 

@@ -1,0 +1,297 @@
+[
+  {
+    "query": "Find LED panels.",
+    "expected_ids": [
+      "P-0032",
+      "P-0033"
+    ],
+    "kind": "plural"
+  },
+  {
+    "query": "find led panels.",
+    "expected_ids": [
+      "P-0032",
+      "P-0033"
+    ],
+    "kind": "case"
+  },
+  {
+    "query": "Do you sell LED panels?",
+    "expected_ids": [
+      "P-0032",
+      "P-0033"
+    ],
+    "kind": "filler"
+  },
+  {
+    "query": "Show me some led pannels.",
+    "expected_ids": [
+      "P-0032",
+      "P-0033"
+    ],
+    "kind": "typo"
+  },
+  {
+    "query": "Find cables.",
+    "expected_ids": [
+      "P-0010",
+      "P-0011",
+      "P-0012",
+      "P-0013",
+      "P-0014",
+      "P-0015",
+      "P-0016",
+      "P-0022"
+    ],
+    "kind": "plural"
+  },
+  {
+    "query": "Find cable.",
+    "expected_ids": [
+      "P-0010",
+      "P-0011",
+      "P-0012",
+      "P-0013",
+      "P-0014",
+      "P-0015",
+      "P-0016",
+      "P-0022"
+    ],
+    "kind": "partial"
+  },
+  {
+    "query": "Do you have copper cables?",
+    "expected_ids": [
+      "P-0010",
+      "P-0011",
+      "P-0015"
+    ],
+    "kind": "descriptive"
+  },
+  {
+    "query": "I need a 2.5mm PVC cable.",
+    "expected_ids": [
+      "P-0011",
+      "P-0012"
+    ],
+    "kind": "filler"
+  },
+  {
+    "query": "Show me products for recessed ceiling lighting.",
+    "expected_ids": [
+      "P-0032",
+      "P-0033"
+    ],
+    "kind": "descriptive"
+  },
+  {
+    "query": "Find me a Lamborghini.",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "Find me something to eat.",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "NITRILE GLOVES",
+    "expected_ids": [
+      "P-0050"
+    ],
+    "kind": "case"
+  },
+  {
+    "query": "nitrile glove",
+    "expected_ids": [
+      "P-0050"
+    ],
+    "kind": "singular"
+  },
+  {
+    "query": "nitrille gloves",
+    "expected_ids": [
+      "P-0050"
+    ],
+    "kind": "typo"
+  },
+  {
+    "query": "anti fog eye protection",
+    "expected_ids": [
+      "P-0051"
+    ],
+    "kind": "descriptive"
+  },
+  {
+    "query": "reflective orange vest",
+    "expected_ids": [
+      "P-0052"
+    ],
+    "kind": "descriptive"
+  },
+  {
+    "query": "steel toe boot size 7",
+    "expected_ids": [
+      "P-0053"
+    ],
+    "kind": "singular"
+  },
+  {
+    "query": "cordless dril",
+    "expected_ids": [
+      "P-0044",
+      "P-0047"
+    ],
+    "kind": "typo"
+  },
+  {
+    "query": "drill with batteries and charger",
+    "expected_ids": [
+      "P-0047"
+    ],
+    "kind": "descriptive"
+  },
+  {
+    "query": "circular saw",
+    "expected_ids": [
+      "P-0046"
+    ],
+    "kind": "partial"
+  },
+  {
+    "query": "please show a screwdriver",
+    "expected_ids": [
+      "P-0040"
+    ],
+    "kind": "filler"
+  },
+  {
+    "query": "HT-SCR-PH2",
+    "expected_ids": [
+      "P-0040"
+    ],
+    "kind": "code"
+  },
+  {
+    "query": "ＣＢＬ－ＰＶＣ－２５",
+    "expected_ids": [
+      "P-0011"
+    ],
+    "kind": "unicode"
+  },
+  {
+    "query": "nylon cable ties",
+    "expected_ids": [
+      "P-0019"
+    ],
+    "kind": "plural"
+  },
+  {
+    "query": "wireless door chime",
+    "expected_ids": [
+      "P-0035"
+    ],
+    "kind": "synonym"
+  },
+  {
+    "query": "14 piece spanner roll",
+    "expected_ids": [
+      "P-0038"
+    ],
+    "kind": "descriptive"
+  },
+  {
+    "query": "weathrproof enclosure",
+    "expected_ids": [
+      "0090013"
+    ],
+    "kind": "typo"
+  },
+  {
+    "query": "copper busbar",
+    "expected_ids": [
+      "0090012"
+    ],
+    "kind": "partial"
+  },
+  {
+    "query": "water pipe 25mm",
+    "expected_ids": [
+      "P-0058"
+    ],
+    "kind": "descriptive"
+  },
+  {
+    "query": "silicone sealants",
+    "expected_ids": [
+      "P-0054"
+    ],
+    "kind": "plural"
+  },
+  {
+    "query": "socket outlet metal clad",
+    "expected_ids": [
+      "P-0031"
+    ],
+    "kind": "descriptive"
+  },
+  {
+    "query": "gate valves",
+    "expected_ids": [
+      "P-0061"
+    ],
+    "kind": "plural"
+  },
+  {
+    "query": "timer switches",
+    "expected_ids": [
+      "P-0036"
+    ],
+    "kind": "plural"
+  },
+  {
+    "query": "LED bulb",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "coffee beans",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "purple lipstick",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "smartphone charger",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "dog food",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "acoustic guitar",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "chocolate cake",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "replacement car tyre",
+    "expected_ids": [],
+    "kind": "negative"
+  },
+  {
+    "query": "summer wedding dress",
+    "expected_ids": [],
+    "kind": "negative"
+  }
+]

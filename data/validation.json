@@ -1,0 +1,67 @@
+[
+  {"kind":"plural","query":"flat washers","ids":["P-0005"]},
+  {"kind":"spec","query":"M8 socket screw 25 mm","ids":["P-0006"]},
+  {"kind":"description","query":"expansion anchor for concrete","ids":["P-0007"]},
+  {"kind":"ambiguous","query":"What screws do you carry?","ids":["P-0006","P-0008"],"clarify":true},
+
+  {"kind":"description","query":"I want a cable for satellite runs","ids":["P-0016"]},
+  {"kind":"typo","query":"flexble cable","ids":["P-0014"]},
+  {"kind":"spec","query":"CAT6 305 metre","ids":["P-0015"]},
+  {"kind":"ambiguous","query":"direct burial cable","ids":["P-0013","P-0022"],"clarify":true},
+
+  {"kind":"plural","query":"cartridge fuses","ids":["P-0027"]},
+  {"kind":"spec","query":"Miniature breaker 32 amp","ids":["P-0025"]},
+  {"kind":"code","query":"ｒｃｂ－４０ａ－３０ｍａ","ids":["P-0026"]},
+  {"kind":"ambiguous","query":"single pole circuit breaker","ids":["P-0023","P-0024","P-0025"],"clarify":true},
+
+  {"kind":"ambiguous","query":"two gang socket","ids":["P-0030","P-0031"],"clarify":true},
+  {"kind":"spec","query":"36W square light","ids":["P-0033"]},
+  {"kind":"typo","query":"busbarr","ids":["0090012"]},
+  {"kind":"description","query":"white moulded outlet","ids":["P-0030"]},
+
+  {"kind":"plural","query":"ceiling fans","ids":["P-0034"]},
+  {"kind":"synonym","query":"doorbell","ids":["P-0035"]},
+  {"kind":"code","query":" tMr-dIG-24h ","ids":["P-0036"]},
+  {"kind":"description","query":"polycarbonate box rated IP65","ids":["0090013"]},
+
+  {"kind":"singular","query":"combination plier","ids":["P-0039"]},
+  {"kind":"ambiguous","query":"Can I see your spanners?","ids":["P-0037","P-0038"],"clarify":true},
+  {"kind":"synonym","query":"12mm combination wrench","ids":["P-0037"]},
+  {"kind":"spec","query":"torque wrench 210 Nm","ids":["P-0043"]},
+
+  {"kind":"partial","query":"angle grind","ids":["P-0045"]},
+  {"kind":"ambiguous","query":"What drills are available?","ids":["P-0044","P-0047"],"clarify":true},
+  {"kind":"description","query":"bare unit without battery","ids":["P-0044"]},
+  {"kind":"typo","query":"circulr saw 185mm","ids":["P-0046"]},
+
+  {"kind":"ambiguous","query":"industrial helmets","ids":["P-0048","P-0049"],"clarify":true},
+  {"kind":"typo","query":"gogles","ids":["P-0051"]},
+  {"kind":"category","query":"safety vest","ids":["P-0052"]},
+  {"kind":"case","query":"BOOTS","ids":["P-0053"]},
+
+  {"kind":"description","query":"quick setting glue for metal","ids":["P-0056"]},
+  {"kind":"spec","query":"black tape 19mm","ids":["P-0057"]},
+  {"kind":"category","query":"adhesive epoxy","ids":["P-0056"]},
+  {"kind":"case","query":"NEUTRAL CURE SILICONE","ids":["P-0054"]},
+
+  {"kind":"category","query":"plumbing elbow","ids":["P-0059"]},
+  {"kind":"typo","query":"presssure pipe","ids":["P-0058"]},
+  {"kind":"partial","query":"bib tap","ids":["P-0060"]},
+  {"kind":"description","query":"I am looking for a cast iron valve","ids":["P-0061"]},
+
+  {"kind":"near-negative","query":"32mm PVC elbow","ids":[]},
+  {"kind":"near-negative","query":"24V cordless drill","ids":[]},
+  {"kind":"near-negative","query":"socket screw M20","ids":[]},
+  {"kind":"near-negative","query":"network switch","ids":[]},
+  {"kind":"near-negative","query":"HDMI cable","ids":[]},
+  {"kind":"near-negative","query":"adhesive labels","ids":[]},
+  {"kind":"near-negative","query":"safety cones","ids":[]},
+  {"kind":"near-negative","query":"power tools battery pack","ids":[]},
+  {"kind":"negative","query":"Where can I get fresh strawberries?","ids":[]},
+  {"kind":"negative","query":"bamboo pillow","ids":[]},
+  {"kind":"negative","query":"Do you stock tennis rackets?","ids":[]},
+  {"kind":"negative","query":"airline tickets","ids":[]},
+  {"kind":"negative","query":"scented candles","ids":[]},
+  {"kind":"negative","query":"electric piano","ids":[]},
+  {"kind":"negative","query":"running shorts","ids":[]}
+]

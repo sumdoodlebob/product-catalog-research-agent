@@ -1,0 +1,730 @@
+[
+  [
+    {
+      "user": "Do you sell LED panels?",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Do you sell LED panels?",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "LED panels"
+              },
+              "id": "call_00_IC3uArzErmPFJK8i5U403965",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"needs_clarification\",\"choices\":[{\"id\":\"P-0032\",\"name\":\"LED Panel Light 18W\",\"code\":\"LMP-LED-18W\",\"score\":0.7691},{\"id\":\"P-0033\",\"name\":\"LED Panel Light 36W\",\"code\":\"LMP-LED-36W\",\"score\":0.7678}],\"question\":\"Which product did you mean? Reply with its option number or name.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "1. LED Panel Light 18W (LMP-LED-18W, P-0032)\n2. LED Panel Light 36W (LMP-LED-36W, P-0033)\nWhich product did you mean? Reply with its option number or name.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0032",
+        "P-0033"
+      ],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "Neither appeals to me, could you show other options?",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Neither appeals to me, could you show other options?",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "",
+                "action": "reject"
+              },
+              "id": "call_00_ziW36JLMNyGFYP6703435578",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"no_results\",\"message\":\"Those choices are dismissed. I can check for other matches or start a new search.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "Those choices are dismissed. I can check for other matches or start a new search.",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [
+        "P-0032",
+        "P-0033"
+      ],
+      "shortlist": null
+    },
+    {
+      "user": "Actually I need some cable instead",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Actually I need some cable instead",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "cable"
+              },
+              "id": "call_00_zKxXP3xLNeLLUNn9DfS73895",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"needs_clarification\",\"choices\":[{\"id\":\"P-0021\",\"name\":\"Cable Lug 2.5mm\",\"code\":\"CBL-LUG-25\",\"score\":0.6642},{\"id\":\"P-0011\",\"name\":\"PVC Cable 2.5mm\",\"code\":\"CBL-PVC-25\",\"score\":0.6622},{\"id\":\"P-0010\",\"name\":\"PVC Cable 1.5mm\",\"code\":\"CBL-PVC-15\",\"score\":0.6574},{\"id\":\"P-0019\",\"name\":\"Cable Tie 200mm\",\"code\":\"CBL-TIE-200\",\"score\":0.6562},{\"id\":\"P-0013\",\"name\":\"Armoured Cable 4.0mm\",\"code\":\"CBL-ARM-40\",\"score\":0.656}],\"question\":\"Which product did you mean? Reply with its option number or name.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "1. Cable Lug 2.5mm (CBL-LUG-25, P-0021)\n2. PVC Cable 2.5mm (CBL-PVC-25, P-0011)\n3. PVC Cable 1.5mm (CBL-PVC-15, P-0010)\n4. Cable Tie 200mm (CBL-TIE-200, P-0019)\n5. Armoured Cable 4.0mm (CBL-ARM-40, P-0013)\nWhich product did you mean? Reply with its option number or name.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0021",
+        "P-0011",
+        "P-0010",
+        "P-0019",
+        "P-0013"
+      ],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "Forget that, return to LED panels",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Forget that, return to LED panels",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "LED panels",
+                "action": "fresh"
+              },
+              "id": "call_00_vbCp1BfXtwYJ6EEJG8SS0038",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"needs_clarification\",\"choices\":[{\"id\":\"P-0032\",\"name\":\"LED Panel Light 18W\",\"code\":\"LMP-LED-18W\",\"score\":0.7691},{\"id\":\"P-0033\",\"name\":\"LED Panel Light 36W\",\"code\":\"LMP-LED-36W\",\"score\":0.7678}],\"question\":\"Which product did you mean? Reply with its option number or name.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "1. LED Panel Light 18W (LMP-LED-18W, P-0032)\n2. LED Panel Light 36W (LMP-LED-36W, P-0033)\nWhich product did you mean? Reply with its option number or name.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0032",
+        "P-0033"
+      ],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "the second one",
+      "messages": [
+        {
+          "role": "human",
+          "content": "the second one",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "get_product_details",
+              "args": {
+                "product_id": "P-0033"
+              },
+              "id": "choice_01781c9f0298407e9758cbed813f5c40",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"product\":{\"id\":\"P-0033\",\"code\":\"LMP-LED-36W\",\"name\":\"LED Panel Light 36W\",\"category\":\"Electrical\",\"description\":\"Recessed square LED panel, 36 watt, 4000K neutral white.\",\"price\":48.0,\"currency\":\"MYR\",\"uom\":\"PCS\",\"stock\":190},\"status\":\"ok\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "LED Panel Light 36W (P-0033) \u2014 MYR 48.00 per PCS, stock 190. Recessed square LED panel, 36 watt, 4000K neutral white.",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "Please put three of that in my shortlist",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Please put three of that in my shortlist",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "add_to_shortlist",
+              "args": {
+                "product_id": "P-0033",
+                "quantity": 3
+              },
+              "id": "call_00_XGxKVyqojrUuqUIHOwFj1945",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"added\",\"item\":{\"id\":\"P-0033\",\"name\":\"LED Panel Light 36W\",\"quantity\":3,\"unit_price\":\"48.00\"}}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "Added 3 \u00d7 LED Panel Light 36W (P-0033).",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "shortlist": [
+        {
+          "id": "P-0033",
+          "name": "LED Panel Light 36W",
+          "quantity": 3,
+          "unit_price": "48.00"
+        }
+      ]
+    },
+    {
+      "user": "What is my total?",
+      "messages": [
+        {
+          "role": "human",
+          "content": "What is my total?",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "get_shortlist",
+              "args": {},
+              "id": "call_00_oQO6Qo732kS5HIN34evd6488",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"ok\",\"items\":[{\"id\":\"P-0033\",\"name\":\"LED Panel Light 36W\",\"quantity\":3,\"unit_price\":\"48.00\",\"line_total\":\"144.00\"}],\"total\":\"144.00\",\"currency\":\"MYR\",\"omitted\":0}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "Your shortlist total is MYR 144.00: 3 \u00d7 LED Panel Light 36W at MYR 48.00 each.",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "shortlist": [
+        {
+          "id": "P-0033",
+          "name": "LED Panel Light 36W",
+          "quantity": 3,
+          "unit_price": "48.00"
+        }
+      ]
+    }
+  ],
+  [
+    {
+      "user": "Show me some led pannels",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Show me some led pannels",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "LED panel"
+              },
+              "id": "call_00_vURE0sk3f1VWaU1WGzAy9519",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"needs_clarification\",\"choices\":[{\"id\":\"P-0032\",\"name\":\"LED Panel Light 18W\",\"code\":\"LMP-LED-18W\",\"score\":0.7691},{\"id\":\"P-0033\",\"name\":\"LED Panel Light 36W\",\"code\":\"LMP-LED-36W\",\"score\":0.7678}],\"question\":\"Which product did you mean? Reply with its option number or name.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "1. LED Panel Light 18W (LMP-LED-18W, P-0032)\n2. LED Panel Light 36W (LMP-LED-36W, P-0033)\nWhich product did you mean? Reply with its option number or name.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0032",
+        "P-0033"
+      ],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "I don't want any of those",
+      "messages": [
+        {
+          "role": "human",
+          "content": "I don't want any of those",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "",
+                "action": "reject"
+              },
+              "id": "call_00_v6MaSs2Rls9F6nICMwPk3696",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"no_results\",\"message\":\"Those choices are dismissed. I can check for other matches or start a new search.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "Those choices are dismissed. I can check for other matches or start a new search.",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [
+        "P-0032",
+        "P-0033"
+      ],
+      "shortlist": null
+    },
+    {
+      "user": "yes, other options please",
+      "messages": [
+        {
+          "role": "human",
+          "content": "yes, other options please",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "",
+                "action": "more"
+              },
+              "id": "call_00_egJ42AnX5kuPAJOIUWQQ1937",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"no_results\",\"message\":\"I found no additional matches for that search. Try a different name or code.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "I found no additional matches for that search. Try a different name or code.",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [
+        "P-0032",
+        "P-0033"
+      ],
+      "shortlist": null
+    },
+    {
+      "user": "Let's abandon this search",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Let's abandon this search",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "",
+                "action": "cancel"
+              },
+              "id": "call_00_ahZ4CsKsG4hxOjrkjexY3581",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"no_results\",\"message\":\"Search cancelled.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "Search cancelled.",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "I need a 2.5mm PVC cable",
+      "messages": [
+        {
+          "role": "human",
+          "content": "I need a 2.5mm PVC cable",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "2.5mm PVC cable"
+              },
+              "id": "call_00_NznkVThc4WU4hrUDF2zt8142",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"needs_clarification\",\"choices\":[{\"id\":\"P-0011\",\"name\":\"PVC Cable 2.5mm\",\"code\":\"CBL-PVC-25\",\"score\":0.8046},{\"id\":\"P-0012\",\"name\":\"PVC Cable 2.5mm Twin Earth\",\"code\":\"CBL-PVC-25-TE\",\"score\":0.7815}],\"question\":\"Which product did you mean? Reply with its option number or name.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "1. PVC Cable 2.5mm (CBL-PVC-25, P-0011)\n2. PVC Cable 2.5mm Twin Earth (CBL-PVC-25-TE, P-0012)\nWhich product did you mean? Reply with its option number or name.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0011",
+        "P-0012"
+      ],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "Show my shortlist",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Show my shortlist",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "get_shortlist",
+              "args": {},
+              "id": "call_00_2jfEeZdGNGZ6PShAyGv12788",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"ok\",\"items\":[],\"total\":\"0.00\",\"currency\":\"MYR\",\"omitted\":0,\"message\":\"Your shortlist is empty.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "Your shortlist is empty \u2014 total 0.00 MYR.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0011",
+        "P-0012"
+      ],
+      "rejected": [],
+      "shortlist": null
+    }
+  ],
+  [
+    {
+      "user": "Show me products for recessed ceiling lighting",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Show me products for recessed ceiling lighting",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "recessed ceiling light"
+              },
+              "id": "call_00_u9j7yRb0GgK3DMq8R5Rt9397",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"needs_clarification\",\"choices\":[{\"id\":\"P-0032\",\"name\":\"LED Panel Light 18W\",\"code\":\"LMP-LED-18W\",\"score\":0.4292},{\"id\":\"P-0033\",\"name\":\"LED Panel Light 36W\",\"code\":\"LMP-LED-36W\",\"score\":0.4281}],\"question\":\"Which product did you mean? Reply with its option number or name.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "1. LED Panel Light 18W (LMP-LED-18W, P-0032)\n2. LED Panel Light 36W (LMP-LED-36W, P-0033)\nWhich product did you mean? Reply with its option number or name.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0032",
+        "P-0033"
+      ],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "Switch to hand tools, a screwdriver please",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Switch to hand tools, a screwdriver please",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "screwdriver"
+              },
+              "id": "call_00_EwzN7CRFxgupw8y7vAzc7791",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"needs_clarification\",\"choices\":[{\"id\":\"P-0040\",\"name\":\"Screwdriver PH2\",\"code\":\"HT-SCR-PH2\",\"score\":0.7401}],\"question\":\"Which product did you mean? Reply with its option number or name.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "1. Screwdriver PH2 (HT-SCR-PH2, P-0040)\nWhich product did you mean? Reply with its option number or name.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0040"
+      ],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "Find me a Lamborghini",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Find me a Lamborghini",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "Lamborghini"
+              },
+              "id": "call_00_F0y7KUYlhB9phL4yeIph4947",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"no_results\",\"message\":\"No match found. Try a shorter name or a product code.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "No match found. Try a shorter name or a product code.",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "Find me something to eat",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Find me something to eat",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "food"
+              },
+              "id": "call_00_kjCt1pYk9FZB1pinVKNx4017",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"no_results\",\"message\":\"No match found. Try a shorter name or a product code.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "No match found. Try a shorter name or a product code.",
+          "calls": []
+        }
+      ],
+      "pending": [],
+      "rejected": [],
+      "shortlist": null
+    },
+    {
+      "user": "Do you have copper cables?",
+      "messages": [
+        {
+          "role": "human",
+          "content": "Do you have copper cables?",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "",
+          "calls": [
+            {
+              "name": "search_products",
+              "args": {
+                "query": "copper cable"
+              },
+              "id": "call_00_JSnHDF6R6XIVRv3VZ7Zk3343",
+              "type": "tool_call"
+            }
+          ]
+        },
+        {
+          "role": "tool",
+          "content": "{\"status\":\"needs_clarification\",\"choices\":[{\"id\":\"P-0021\",\"name\":\"Cable Lug 2.5mm\",\"code\":\"CBL-LUG-25\",\"score\":0.5157},{\"id\":\"P-0011\",\"name\":\"PVC Cable 2.5mm\",\"code\":\"CBL-PVC-25\",\"score\":0.5123},{\"id\":\"P-0010\",\"name\":\"PVC Cable 1.5mm\",\"code\":\"CBL-PVC-15\",\"score\":0.5042},{\"id\":\"P-0015\",\"name\":\"Cat6 Network Cable 305m Box\",\"code\":\"CBL-CAT6-305\",\"score\":0.494}],\"question\":\"Which product did you mean? Reply with its option number or name.\"}",
+          "calls": []
+        },
+        {
+          "role": "ai",
+          "content": "1. Cable Lug 2.5mm (CBL-LUG-25, P-0021)\n2. PVC Cable 2.5mm (CBL-PVC-25, P-0011)\n3. PVC Cable 1.5mm (CBL-PVC-15, P-0010)\n4. Cat6 Network Cable 305m Box (CBL-CAT6-305, P-0015)\nWhich product did you mean? Reply with its option number or name.",
+          "calls": []
+        }
+      ],
+      "pending": [
+        "P-0021",
+        "P-0011",
+        "P-0010",
+        "P-0015"
+      ],
+      "rejected": [],
+      "shortlist": null
+    }
+  ]
+]

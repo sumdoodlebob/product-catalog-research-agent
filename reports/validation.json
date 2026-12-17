@@ -1,0 +1,1738 @@
+{
+  "previous": {
+    "dataset_sha256": "2c4aa13add675a8605e848bd910bba212dc5038539368dc2ad8f660a4bc9f673",
+    "positive": 40,
+    "negative": 15,
+    "top1_correct": 31,
+    "top5_correct": 31,
+    "false_positives": 3,
+    "false_positive_rate": 0.2,
+    "false_negatives": 9,
+    "false_negative_rate": 0.225,
+    "correct_auto": 7,
+    "incorrect_auto": 0,
+    "requested_clarifications": 7,
+    "complete_clarifications": 3,
+    "menus": 27,
+    "menus_with_relevant_choice": 24,
+    "menu_relevant_rows": 28,
+    "menu_rows": 36,
+    "results": [
+      {
+        "kind": "plural",
+        "query": "flat washers",
+        "ids": [
+          "P-0005"
+        ],
+        "top5": [
+          "P-0005"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "spec",
+        "query": "M8 socket screw 25 mm",
+        "ids": [
+          "P-0006"
+        ],
+        "top5": [
+          "P-0006"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "expansion anchor for concrete",
+        "ids": [
+          "P-0007"
+        ],
+        "top5": [
+          "P-0007"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "What screws do you carry?",
+        "ids": [
+          "P-0006",
+          "P-0008"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "I want a cable for satellite runs",
+        "ids": [
+          "P-0016"
+        ],
+        "top5": [
+          "P-0016"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "flexble cable",
+        "ids": [
+          "P-0014"
+        ],
+        "top5": [
+          "P-0014"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "CAT6 305 metre",
+        "ids": [
+          "P-0015"
+        ],
+        "top5": [
+          "P-0015"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "direct burial cable",
+        "ids": [
+          "P-0013",
+          "P-0022"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0013",
+          "P-0022"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "plural",
+        "query": "cartridge fuses",
+        "ids": [
+          "P-0027"
+        ],
+        "top5": [
+          "P-0027"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "Miniature breaker 32 amp",
+        "ids": [
+          "P-0025"
+        ],
+        "top5": [
+          "P-0025",
+          "P-0024",
+          "P-0023"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "code",
+        "query": "\uff52\uff43\uff42\uff0d\uff14\uff10\uff41\uff0d\uff13\uff10\uff4d\uff41",
+        "ids": [
+          "P-0026"
+        ],
+        "top5": [
+          "P-0026"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "ambiguous",
+        "query": "single pole circuit breaker",
+        "ids": [
+          "P-0023",
+          "P-0024",
+          "P-0025"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0025",
+          "P-0024",
+          "P-0023",
+          "P-0026"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "two gang socket",
+        "ids": [
+          "P-0030",
+          "P-0031"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0030",
+          "P-0031"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "36W square light",
+        "ids": [
+          "P-0033"
+        ],
+        "top5": [
+          "P-0033",
+          "P-0032"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "busbarr",
+        "ids": [
+          "0090012"
+        ],
+        "top5": [
+          "0090012"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "white moulded outlet",
+        "ids": [
+          "P-0030"
+        ],
+        "top5": [
+          "P-0030"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "plural",
+        "query": "ceiling fans",
+        "ids": [
+          "P-0034"
+        ],
+        "top5": [
+          "P-0034"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "synonym",
+        "query": "doorbell",
+        "ids": [
+          "P-0035"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "code",
+        "query": " tMr-dIG-24h ",
+        "ids": [
+          "P-0036"
+        ],
+        "top5": [
+          "P-0036"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "polycarbonate box rated IP65",
+        "ids": [
+          "0090013"
+        ],
+        "top5": [
+          "0090013"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "singular",
+        "query": "combination plier",
+        "ids": [
+          "P-0039"
+        ],
+        "top5": [
+          "P-0039"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "Can I see your spanners?",
+        "ids": [
+          "P-0037",
+          "P-0038"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "synonym",
+        "query": "12mm combination wrench",
+        "ids": [
+          "P-0037"
+        ],
+        "top5": [
+          "P-0037"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "torque wrench 210 Nm",
+        "ids": [
+          "P-0043"
+        ],
+        "top5": [
+          "P-0043"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "partial",
+        "query": "angle grind",
+        "ids": [
+          "P-0045"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "What drills are available?",
+        "ids": [
+          "P-0044",
+          "P-0047"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "bare unit without battery",
+        "ids": [
+          "P-0044"
+        ],
+        "top5": [
+          "P-0044"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "circulr saw 185mm",
+        "ids": [
+          "P-0046"
+        ],
+        "top5": [
+          "P-0046"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "industrial helmets",
+        "ids": [
+          "P-0048",
+          "P-0049"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0048"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "gogles",
+        "ids": [
+          "P-0051"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "safety vest",
+        "ids": [
+          "P-0052"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "case",
+        "query": "BOOTS",
+        "ids": [
+          "P-0053"
+        ],
+        "top5": [
+          "P-0053"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "quick setting glue for metal",
+        "ids": [
+          "P-0056"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "black tape 19mm",
+        "ids": [
+          "P-0057"
+        ],
+        "top5": [
+          "P-0057"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "adhesive epoxy",
+        "ids": [
+          "P-0056"
+        ],
+        "top5": [
+          "P-0056"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "case",
+        "query": "NEUTRAL CURE SILICONE",
+        "ids": [
+          "P-0054"
+        ],
+        "top5": [
+          "P-0054"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "plumbing elbow",
+        "ids": [
+          "P-0059"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "presssure pipe",
+        "ids": [
+          "P-0058"
+        ],
+        "top5": [
+          "P-0058"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "partial",
+        "query": "bib tap",
+        "ids": [
+          "P-0060"
+        ],
+        "top5": [
+          "P-0060"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "I am looking for a cast iron valve",
+        "ids": [
+          "P-0061"
+        ],
+        "top5": [
+          "P-0061"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "32mm PVC elbow",
+        "ids": [],
+        "top5": [
+          "P-0059"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "24V cordless drill",
+        "ids": [],
+        "top5": [
+          "P-0047",
+          "P-0044"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "socket screw M20",
+        "ids": [],
+        "top5": [
+          "P-0006"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "network switch",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "HDMI cable",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "adhesive labels",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "safety cones",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "power tools battery pack",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "Where can I get fresh strawberries?",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "bamboo pillow",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "Do you stock tennis rackets?",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "airline tickets",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "scented candles",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "electric piano",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "running shorts",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      }
+    ]
+  },
+  "candidate": {
+    "dataset_sha256": "2c4aa13add675a8605e848bd910bba212dc5038539368dc2ad8f660a4bc9f673",
+    "positive": 40,
+    "negative": 15,
+    "top1_correct": 34,
+    "top5_correct": 34,
+    "false_positives": 0,
+    "false_positive_rate": 0.0,
+    "false_negatives": 6,
+    "false_negative_rate": 0.15,
+    "correct_auto": 7,
+    "incorrect_auto": 0,
+    "requested_clarifications": 7,
+    "complete_clarifications": 3,
+    "menus": 27,
+    "menus_with_relevant_choice": 27,
+    "menu_relevant_rows": 31,
+    "menu_rows": 31,
+    "results": [
+      {
+        "kind": "plural",
+        "query": "flat washers",
+        "ids": [
+          "P-0005"
+        ],
+        "top5": [
+          "P-0005"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "spec",
+        "query": "M8 socket screw 25 mm",
+        "ids": [
+          "P-0006"
+        ],
+        "top5": [
+          "P-0006"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "expansion anchor for concrete",
+        "ids": [
+          "P-0007"
+        ],
+        "top5": [
+          "P-0007"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "What screws do you carry?",
+        "ids": [
+          "P-0006",
+          "P-0008"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "I want a cable for satellite runs",
+        "ids": [
+          "P-0016"
+        ],
+        "top5": [
+          "P-0016"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "flexble cable",
+        "ids": [
+          "P-0014"
+        ],
+        "top5": [
+          "P-0014"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "CAT6 305 metre",
+        "ids": [
+          "P-0015"
+        ],
+        "top5": [
+          "P-0015"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "direct burial cable",
+        "ids": [
+          "P-0013",
+          "P-0022"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0013",
+          "P-0022"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "plural",
+        "query": "cartridge fuses",
+        "ids": [
+          "P-0027"
+        ],
+        "top5": [
+          "P-0027"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "Miniature breaker 32 amp",
+        "ids": [
+          "P-0025"
+        ],
+        "top5": [
+          "P-0025"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "code",
+        "query": "\uff52\uff43\uff42\uff0d\uff14\uff10\uff41\uff0d\uff13\uff10\uff4d\uff41",
+        "ids": [
+          "P-0026"
+        ],
+        "top5": [
+          "P-0026"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "ambiguous",
+        "query": "single pole circuit breaker",
+        "ids": [
+          "P-0023",
+          "P-0024",
+          "P-0025"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0025",
+          "P-0024",
+          "P-0023"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "two gang socket",
+        "ids": [
+          "P-0030",
+          "P-0031"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0030",
+          "P-0031"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "36W square light",
+        "ids": [
+          "P-0033"
+        ],
+        "top5": [
+          "P-0033"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "busbarr",
+        "ids": [
+          "0090012"
+        ],
+        "top5": [
+          "0090012"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "white moulded outlet",
+        "ids": [
+          "P-0030"
+        ],
+        "top5": [
+          "P-0030"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "plural",
+        "query": "ceiling fans",
+        "ids": [
+          "P-0034"
+        ],
+        "top5": [
+          "P-0034"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "synonym",
+        "query": "doorbell",
+        "ids": [
+          "P-0035"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "code",
+        "query": " tMr-dIG-24h ",
+        "ids": [
+          "P-0036"
+        ],
+        "top5": [
+          "P-0036"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "polycarbonate box rated IP65",
+        "ids": [
+          "0090013"
+        ],
+        "top5": [
+          "0090013"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "singular",
+        "query": "combination plier",
+        "ids": [
+          "P-0039"
+        ],
+        "top5": [
+          "P-0039"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "Can I see your spanners?",
+        "ids": [
+          "P-0037",
+          "P-0038"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "synonym",
+        "query": "12mm combination wrench",
+        "ids": [
+          "P-0037"
+        ],
+        "top5": [
+          "P-0037"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "torque wrench 210 Nm",
+        "ids": [
+          "P-0043"
+        ],
+        "top5": [
+          "P-0043"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "partial",
+        "query": "angle grind",
+        "ids": [
+          "P-0045"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "What drills are available?",
+        "ids": [
+          "P-0044",
+          "P-0047"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "bare unit without battery",
+        "ids": [
+          "P-0044"
+        ],
+        "top5": [
+          "P-0044"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "circulr saw 185mm",
+        "ids": [
+          "P-0046"
+        ],
+        "top5": [
+          "P-0046"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "industrial helmets",
+        "ids": [
+          "P-0048",
+          "P-0049"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0048"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "gogles",
+        "ids": [
+          "P-0051"
+        ],
+        "top5": [
+          "P-0051"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "safety vest",
+        "ids": [
+          "P-0052"
+        ],
+        "top5": [
+          "P-0052"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "case",
+        "query": "BOOTS",
+        "ids": [
+          "P-0053"
+        ],
+        "top5": [
+          "P-0053"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "quick setting glue for metal",
+        "ids": [
+          "P-0056"
+        ],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "black tape 19mm",
+        "ids": [
+          "P-0057"
+        ],
+        "top5": [
+          "P-0057"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "adhesive epoxy",
+        "ids": [
+          "P-0056"
+        ],
+        "top5": [
+          "P-0056"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "case",
+        "query": "NEUTRAL CURE SILICONE",
+        "ids": [
+          "P-0054"
+        ],
+        "top5": [
+          "P-0054"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "plumbing elbow",
+        "ids": [
+          "P-0059"
+        ],
+        "top5": [
+          "P-0059"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "presssure pipe",
+        "ids": [
+          "P-0058"
+        ],
+        "top5": [
+          "P-0058"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "partial",
+        "query": "bib tap",
+        "ids": [
+          "P-0060"
+        ],
+        "top5": [
+          "P-0060"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "I am looking for a cast iron valve",
+        "ids": [
+          "P-0061"
+        ],
+        "top5": [
+          "P-0061"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "32mm PVC elbow",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "24V cordless drill",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "socket screw M20",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "network switch",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "HDMI cable",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "adhesive labels",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "safety cones",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "power tools battery pack",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "Where can I get fresh strawberries?",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "bamboo pillow",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "Do you stock tennis rackets?",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "airline tickets",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "scented candles",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "electric piano",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "running shorts",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      }
+    ]
+  },
+  "semantic": {
+    "dataset_sha256": "2c4aa13add675a8605e848bd910bba212dc5038539368dc2ad8f660a4bc9f673",
+    "positive": 40,
+    "negative": 15,
+    "top1_correct": 37,
+    "top5_correct": 37,
+    "false_positives": 3,
+    "false_positive_rate": 0.2,
+    "false_negatives": 3,
+    "false_negative_rate": 0.075,
+    "correct_auto": 7,
+    "incorrect_auto": 0,
+    "requested_clarifications": 7,
+    "complete_clarifications": 3,
+    "menus": 33,
+    "menus_with_relevant_choice": 30,
+    "menu_relevant_rows": 34,
+    "menu_rows": 37,
+    "results": [
+      {
+        "kind": "plural",
+        "query": "flat washers",
+        "ids": [
+          "P-0005"
+        ],
+        "top5": [
+          "P-0005"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "spec",
+        "query": "M8 socket screw 25 mm",
+        "ids": [
+          "P-0006"
+        ],
+        "top5": [
+          "P-0006"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "expansion anchor for concrete",
+        "ids": [
+          "P-0007"
+        ],
+        "top5": [
+          "P-0007"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "What screws do you carry?",
+        "ids": [
+          "P-0006",
+          "P-0008"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "I want a cable for satellite runs",
+        "ids": [
+          "P-0016"
+        ],
+        "top5": [
+          "P-0016"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "flexble cable",
+        "ids": [
+          "P-0014"
+        ],
+        "top5": [
+          "P-0014"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "CAT6 305 metre",
+        "ids": [
+          "P-0015"
+        ],
+        "top5": [
+          "P-0015"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "direct burial cable",
+        "ids": [
+          "P-0013",
+          "P-0022"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0013",
+          "P-0022"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "plural",
+        "query": "cartridge fuses",
+        "ids": [
+          "P-0027"
+        ],
+        "top5": [
+          "P-0027"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "Miniature breaker 32 amp",
+        "ids": [
+          "P-0025"
+        ],
+        "top5": [
+          "P-0025"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "code",
+        "query": "\uff52\uff43\uff42\uff0d\uff14\uff10\uff41\uff0d\uff13\uff10\uff4d\uff41",
+        "ids": [
+          "P-0026"
+        ],
+        "top5": [
+          "P-0026"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "ambiguous",
+        "query": "single pole circuit breaker",
+        "ids": [
+          "P-0023",
+          "P-0024",
+          "P-0025"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0025",
+          "P-0024",
+          "P-0023"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "two gang socket",
+        "ids": [
+          "P-0030",
+          "P-0031"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0030",
+          "P-0031"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "36W square light",
+        "ids": [
+          "P-0033"
+        ],
+        "top5": [
+          "P-0033"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "busbarr",
+        "ids": [
+          "0090012"
+        ],
+        "top5": [
+          "0090012"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "white moulded outlet",
+        "ids": [
+          "P-0030"
+        ],
+        "top5": [
+          "P-0030"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "plural",
+        "query": "ceiling fans",
+        "ids": [
+          "P-0034"
+        ],
+        "top5": [
+          "P-0034"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "synonym",
+        "query": "doorbell",
+        "ids": [
+          "P-0035"
+        ],
+        "top5": [
+          "P-0035"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "code",
+        "query": " tMr-dIG-24h ",
+        "ids": [
+          "P-0036"
+        ],
+        "top5": [
+          "P-0036"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "polycarbonate box rated IP65",
+        "ids": [
+          "0090013"
+        ],
+        "top5": [
+          "0090013"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "singular",
+        "query": "combination plier",
+        "ids": [
+          "P-0039"
+        ],
+        "top5": [
+          "P-0039"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "Can I see your spanners?",
+        "ids": [
+          "P-0037",
+          "P-0038"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "synonym",
+        "query": "12mm combination wrench",
+        "ids": [
+          "P-0037"
+        ],
+        "top5": [
+          "P-0037"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "torque wrench 210 Nm",
+        "ids": [
+          "P-0043"
+        ],
+        "top5": [
+          "P-0043"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "partial",
+        "query": "angle grind",
+        "ids": [
+          "P-0045"
+        ],
+        "top5": [
+          "P-0045"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "What drills are available?",
+        "ids": [
+          "P-0044",
+          "P-0047"
+        ],
+        "clarify": true,
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "bare unit without battery",
+        "ids": [
+          "P-0044"
+        ],
+        "top5": [
+          "P-0044"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "circulr saw 185mm",
+        "ids": [
+          "P-0046"
+        ],
+        "top5": [
+          "P-0046"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "ambiguous",
+        "query": "industrial helmets",
+        "ids": [
+          "P-0048",
+          "P-0049"
+        ],
+        "clarify": true,
+        "top5": [
+          "P-0048"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "gogles",
+        "ids": [
+          "P-0051"
+        ],
+        "top5": [
+          "P-0051"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "safety vest",
+        "ids": [
+          "P-0052"
+        ],
+        "top5": [
+          "P-0052"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "case",
+        "query": "BOOTS",
+        "ids": [
+          "P-0053"
+        ],
+        "top5": [
+          "P-0053"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "description",
+        "query": "quick setting glue for metal",
+        "ids": [
+          "P-0056"
+        ],
+        "top5": [
+          "P-0056"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "spec",
+        "query": "black tape 19mm",
+        "ids": [
+          "P-0057"
+        ],
+        "top5": [
+          "P-0057"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "adhesive epoxy",
+        "ids": [
+          "P-0056"
+        ],
+        "top5": [
+          "P-0056"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "case",
+        "query": "NEUTRAL CURE SILICONE",
+        "ids": [
+          "P-0054"
+        ],
+        "top5": [
+          "P-0054"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "category",
+        "query": "plumbing elbow",
+        "ids": [
+          "P-0059"
+        ],
+        "top5": [
+          "P-0059"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "typo",
+        "query": "presssure pipe",
+        "ids": [
+          "P-0058"
+        ],
+        "top5": [
+          "P-0058"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "partial",
+        "query": "bib tap",
+        "ids": [
+          "P-0060"
+        ],
+        "top5": [
+          "P-0060"
+        ],
+        "auto": true
+      },
+      {
+        "kind": "description",
+        "query": "I am looking for a cast iron valve",
+        "ids": [
+          "P-0061"
+        ],
+        "top5": [
+          "P-0061"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "32mm PVC elbow",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "24V cordless drill",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "socket screw M20",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "network switch",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "HDMI cable",
+        "ids": [],
+        "top5": [
+          "P-0016"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "adhesive labels",
+        "ids": [],
+        "top5": [
+          "P-0056"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "safety cones",
+        "ids": [],
+        "top5": [
+          "P-0048"
+        ],
+        "auto": false
+      },
+      {
+        "kind": "near-negative",
+        "query": "power tools battery pack",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "Where can I get fresh strawberries?",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "bamboo pillow",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "Do you stock tennis rackets?",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "airline tickets",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "scented candles",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "electric piano",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      },
+      {
+        "kind": "negative",
+        "query": "running shorts",
+        "ids": [],
+        "top5": [],
+        "auto": false
+      }
+    ]
+  }
+}

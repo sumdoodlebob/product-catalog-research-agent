@@ -1,0 +1,280 @@
+{
+  "originalprobe": [
+    {
+      "query": "gloves",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "gloves",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0050"
+      ],
+      "selected": null,
+      "answer": "1. Nitrile Gloves Box 100 (SFT-GLV-NIT, P-0050)\nWhich product did you mean? Reply with its option number or name."
+    },
+    {
+      "query": "safety gloves",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "safety gloves",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [],
+      "selected": null,
+      "answer": "No match found. Try a shorter name or a product code."
+    },
+    {
+      "query": "glovs",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "gloves",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0050"
+      ],
+      "selected": null,
+      "answer": "1. Nitrile Gloves Box 100 (SFT-GLV-NIT, P-0050)\nWhich product did you mean? Reply with its option number or name."
+    },
+    {
+      "query": "Do you sell anything for protecting my hands while working?",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "hand protection work gloves",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [],
+      "selected": null,
+      "answer": "No match found. Try a shorter name or a product code."
+    },
+    {
+      "query": "led pannels",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "LED panels",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0032",
+        "P-0033"
+      ],
+      "selected": null,
+      "answer": "1. LED Panel Light 18W (LMP-LED-18W, P-0032)\n2. LED Panel Light 36W (LMP-LED-36W, P-0033)\nWhich product did you mean? Reply with its option number or name."
+    },
+    {
+      "query": "Do you sell iPhones?",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "iPhone",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [],
+      "selected": null,
+      "answer": "No match found. Try a shorter name or a product code."
+    },
+    {
+      "query": "hex bolt m12 50",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "hex bolt M12 50",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0001",
+        "P-0002",
+        "P-0004",
+        "P-0009",
+        "P-0003"
+      ],
+      "selected": null,
+      "answer": "1. Hex Bolt M12 x 50mm (FST-HB-M12X50, P-0001)\n2. Hex Bolt M12 x 50mm HD (FST-HB-M12X50-HD, P-0002)\n3. Hex Nut M12 (FST-HN-M12, P-0004)\n4. Hex Bolt M16 x 80mm (FST-HB-M16X80, P-0009)\n5. Hex Bolt M10 x 40mm (FST-HB-M10X40, P-0003)\nWhich product did you mean? Reply with its option number or name."
+    }
+  ],
+  "confirmed": [
+    {
+      "query": "gloves",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "gloves"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0050"
+      ],
+      "selected": null,
+      "answer": "1. Nitrile Gloves Box 100 (SFT-GLV-NIT, P-0050)\nWhich product did you mean? Reply with its option number or name."
+    },
+    {
+      "query": "safety gloves",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "safety gloves",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0050"
+      ],
+      "selected": null,
+      "answer": "1. Nitrile Gloves Box 100 (SFT-GLV-NIT, P-0050)\nWhich product did you mean? Reply with its option number or name."
+    },
+    {
+      "query": "glovs",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "gloves"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0050"
+      ],
+      "selected": null,
+      "answer": "1. Nitrile Gloves Box 100 (SFT-GLV-NIT, P-0050)\nWhich product did you mean? Reply with its option number or name."
+    },
+    {
+      "query": "Do you sell anything for protecting my hands while working?",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "work gloves"
+          }
+        ]
+      ],
+      "pending": [],
+      "selected": null,
+      "answer": "No match found. Try a shorter name or a product code."
+    },
+    {
+      "query": "led pannels",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "LED panel"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0032",
+        "P-0033"
+      ],
+      "selected": null,
+      "answer": "1. LED Panel Light 18W (LMP-LED-18W, P-0032)\n2. LED Panel Light 36W (LMP-LED-36W, P-0033)\nWhich product did you mean? Reply with its option number or name."
+    },
+    {
+      "query": "Do you sell iPhones?",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "iPhone"
+          }
+        ]
+      ],
+      "pending": [],
+      "selected": null,
+      "answer": "No match found. Try a shorter name or a product code."
+    },
+    {
+      "query": "hex bolt m12 50",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "hex bolt m12 50",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [
+        "P-0001",
+        "P-0002"
+      ],
+      "selected": null,
+      "answer": "1. Hex Bolt M12 x 50mm (FST-HB-M12X50, P-0001)\n2. Hex Bolt M12 x 50mm HD (FST-HB-M12X50-HD, P-0002)\nWhich product did you mean? Reply with its option number or name."
+    },
+    {
+      "query": "What can I wear to keep my hands covered on the job?",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "work gloves",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [],
+      "selected": null,
+      "answer": "No match found. Try a shorter name or a product code."
+    },
+    {
+      "query": "I need something to protect my hands when working",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "work gloves",
+            "action": "fresh"
+          }
+        ]
+      ],
+      "pending": [],
+      "selected": null,
+      "answer": "No match found. Try a shorter name or a product code."
+    },
+    {
+      "query": "Where can I get a kitchen blender?",
+      "calls": [
+        [
+          "search_products",
+          {
+            "query": "kitchen blender"
+          }
+        ]
+      ],
+      "pending": [],
+      "selected": null,
+      "answer": "No match found. Try a shorter name or a product code."
+    }
+  ]
+}

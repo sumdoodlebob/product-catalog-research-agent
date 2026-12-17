@@ -1,0 +1,170 @@
+{
+  "code_bonus": 0.65,
+  "queries": 20,
+  "keyword_correct": 10,
+  "correct": 13,
+  "auto_selections": 3,
+  "incorrect_auto": 0,
+  "results": [
+    {
+      "query": "hex bolt m12 50",
+      "expected_id": "P-0001",
+      "keyword_id": "P-0001",
+      "actual_id": "P-0001",
+      "top_score": 0.84447,
+      "auto": false
+    },
+    {
+      "query": "FST-HB-M12X50",
+      "expected_id": "P-0001",
+      "keyword_id": "P-0001",
+      "actual_id": "P-0001",
+      "top_score": 1.492,
+      "auto": true
+    },
+    {
+      "query": "18 watt led panel",
+      "expected_id": "P-0032",
+      "keyword_id": "P-0032",
+      "actual_id": "P-0032",
+      "top_score": 0.73734,
+      "auto": false
+    },
+    {
+      "query": "heavy duty galvanised hex bolt m12",
+      "expected_id": "P-0002",
+      "keyword_id": "P-0002",
+      "actual_id": "P-0002",
+      "top_score": 0.68587,
+      "auto": false
+    },
+    {
+      "query": "CBL-PVC-25",
+      "expected_id": "P-0011",
+      "keyword_id": "P-0011",
+      "actual_id": "P-0011",
+      "top_score": 1.41484,
+      "auto": true
+    },
+    {
+      "query": "mcb 63 amp c curve",
+      "expected_id": "P-0024",
+      "keyword_id": "P-0024",
+      "actual_id": "P-0024",
+      "top_score": 0.79917,
+      "auto": false
+    },
+    {
+      "query": "armoured cable 6mm",
+      "expected_id": "P-0022",
+      "keyword_id": "P-0013",
+      "actual_id": "P-0022",
+      "top_score": 0.80161,
+      "auto": true
+    },
+    {
+      "query": "brass cable gland pg16",
+      "expected_id": "P-0018",
+      "keyword_id": "P-0018",
+      "actual_id": "P-0018",
+      "top_score": 0.79117,
+      "auto": false
+    },
+    {
+      "query": "TORQMAX",
+      "expected_id": "P-0043",
+      "keyword_id": "P-0042",
+      "actual_id": "P-0043",
+      "top_score": 1.35135,
+      "auto": false
+    },
+    {
+      "query": "wd40",
+      "expected_id": "P-0055",
+      "keyword_id": null,
+      "actual_id": "P-0055",
+      "top_score": 0.75537,
+      "auto": false
+    },
+    {
+      "query": "elcb",
+      "expected_id": "P-0026",
+      "keyword_id": null,
+      "actual_id": null,
+      "top_score": null,
+      "auto": false
+    },
+    {
+      "query": "hard hat with vents",
+      "expected_id": "P-0049",
+      "keyword_id": "P-0016",
+      "actual_id": null,
+      "top_score": null,
+      "auto": false
+    },
+    {
+      "query": "rust loosener can",
+      "expected_id": "P-0055",
+      "keyword_id": "P-0061",
+      "actual_id": null,
+      "top_score": null,
+      "auto": false
+    },
+    {
+      "query": "disposable hand protection",
+      "expected_id": "P-0050",
+      "keyword_id": "P-0029",
+      "actual_id": null,
+      "top_score": null,
+      "auto": false
+    },
+    {
+      "query": "fluorescent worker jacket",
+      "expected_id": "P-0052",
+      "keyword_id": null,
+      "actual_id": null,
+      "top_score": null,
+      "auto": false
+    },
+    {
+      "query": "spike arrestor for switchboard",
+      "expected_id": "P-0029",
+      "keyword_id": "P-0002",
+      "actual_id": null,
+      "top_score": null,
+      "auto": false
+    },
+    {
+      "query": "dynabolt",
+      "expected_id": "P-0007",
+      "keyword_id": null,
+      "actual_id": null,
+      "top_score": null,
+      "auto": false
+    },
+    {
+      "query": "tape measure 5m",
+      "expected_id": "P-0041",
+      "keyword_id": "P-0041",
+      "actual_id": "P-0041",
+      "top_score": 0.63607,
+      "auto": false
+    },
+    {
+      "query": "8 way distribution board",
+      "expected_id": "P-0028",
+      "keyword_id": "P-0028",
+      "actual_id": "P-0028",
+      "top_score": 0.77919,
+      "auto": false
+    },
+    {
+      "query": "steel toe boots size 7",
+      "expected_id": "P-0053",
+      "keyword_id": "P-0053",
+      "actual_id": "P-0053",
+      "top_score": 0.69744,
+      "auto": false
+    }
+  ]
+}
